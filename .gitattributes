@@ -1,1 +1,2 @@
-data/raw/*.csv -text
+# Preservar los bytes del ZIP, incluidas las huellas del calendario y de config_final.json.
+* -text

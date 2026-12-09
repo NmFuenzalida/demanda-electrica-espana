@@ -1,0 +1,19 @@
+PI-01 Carga | PASA | 0.00 s
+PI-02 UTC | PASA | 0.01 s
+PI-03 Variables | PASA | 0.25 s
+PI-04 Sin fuga | PASA | 1.10 s
+PI-05 Horizonte | PASA | 0.04 s
+PI-06 Métricas | PASA | 0.02 s
+PR-01 Regresión S8 | PASA | 0.00 s
+PR-02 Producto | PASA | 0.04 s
+ES-01 Laboral | PASA | 4.16 s
+ES-02 Fin de semana | PASA | 4.87 s
+ES-03 Festivo nacional | PASA | 3.92 s
+ES-04 Demanda incompleta | PASA | 3.88 s
+ES-05 Cambios de hora | PASA | 7.06 s
+RB-01 Hora ausente | PASA | 0.48 s
+RB-02 Hora duplicada | PASA | 0.46 s
+RB-03 Archivo ausente | PASA | 0.00 s
+RB-04 Columna ausente | PASA | 0.29 s
+RE-01 Rendimiento | PASA | 0.01 s | todo 18.93 s, visor máximo 4.85 s
+18/18 pruebas pasaron.

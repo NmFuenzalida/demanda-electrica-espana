@@ -1,0 +1,24 @@
+Validación 2017 reproducida con 8754 horas comunes.
+                 horas   MAE_MW  reduccion_vs_diaria_pct
+persist_diaria    8754  2416.10                     0.00
+persist_semanal   8754  2639.24                    -9.24
+V1                8754  1804.14                    25.33
+V2                8754  1672.85                    30.76
+V2F               8754  1667.04                    31.00
+V3                8754  1692.37                    29.95
+congelada         8754  1623.51                    32.80
+operador          8754   314.11                    87.00
+
+Evaluación 2018
+                 horas   MAE_MW  reduccion_vs_diaria_pct
+persist_diaria    8754  2518.61                     0.00
+persist_semanal   8754  2642.90                    -4.93
+V1                8754  1752.10                    30.43
+V2                8754  1603.85                    36.32
+V2F               8754  1607.97                    36.16
+V3                8754  1642.46                    34.79
+congelada         8754  1525.43                    39.43
+operador          8754   269.73                    89.29
+
+Cobertura P10–P90 81.39%.
+Tiempo total 18.93 s.

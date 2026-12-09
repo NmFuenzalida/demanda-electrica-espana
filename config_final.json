@@ -1,0 +1,13 @@
+{
+  "version": "V2F",
+  "parametros": {
+    "learning_rate": 0.05,
+    "max_iter": 300,
+    "max_leaf_nodes": 63,
+    "early_stopping": false
+  },
+  "semilla": 0,
+  "MAE_2017_MW": 1623.5099223632747,
+  "sha256_festivos": "360c5bcaf8cc0848c19743d3010ab521d2d4280efdf2232f057dc0bbcf273f34",
+  "commit_base": "5674abc763ed50ab5d95b38882dc41e3b04c2ee5"
+}

@@ -6,6 +6,13 @@ __pycache__/
 .pytest_cache/
 .env
 .env.*
+.codex/
+.claude/
+*.pem
+*.key
+AGENTS.md
+PROMPT_*.md
+GUIA_VIVA*.md
 .vscode/
 .idea/
 .DS_Store
